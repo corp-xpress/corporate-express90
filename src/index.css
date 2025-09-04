@@ -1,0 +1,4 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+.hero{background-image:linear-gradient(rgba(11,27,52,.7),rgba(11,27,52,.7)),url('/hero.jpg');background-size:cover;background-position:center}

@@ -1,0 +1,2 @@
+import React from 'react';import posts from '../content/blogs.js'
+export default function Blog(){return <div className='max-w-3xl mx-auto px-6 py-12 space-y-8'><h1 className='text-2xl font-bold'>Blog</h1>{posts.map(p=> <article key={p.slug} className='bg-white rounded-2xl p-6 shadow'><h2 className='text-xl font-semibold'>{p.title}</h2><div className='mt-1 text-sm text-gray-500'>{p.date}</div><div className='prose mt-4' dangerouslySetInnerHTML={{__html:p.html}}/></article>)}</div>}

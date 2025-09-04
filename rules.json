@@ -1,0 +1,504 @@
+{
+  "states": {
+    "Alabama": {
+      "llc_fee": 200,
+      "corp_fee": 200,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Alaska": {
+      "llc_fee": 250,
+      "corp_fee": 250,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Arizona": {
+      "llc_fee": 50,
+      "corp_fee": 60,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": true
+    },
+    "Arkansas": {
+      "llc_fee": 50,
+      "corp_fee": 50,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "California": {
+      "llc_fee": 70,
+      "corp_fee": 100,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": true,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Colorado": {
+      "llc_fee": 50,
+      "corp_fee": 50,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Connecticut": {
+      "llc_fee": 120,
+      "corp_fee": 250,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Delaware": {
+      "llc_fee": 90,
+      "corp_fee": 89,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Florida": {
+      "llc_fee": 125,
+      "corp_fee": 70,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": true,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Georgia": {
+      "llc_fee": 100,
+      "corp_fee": 100,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": true,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Hawaii": {
+      "llc_fee": 50,
+      "corp_fee": 50,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Idaho": {
+      "llc_fee": 100,
+      "corp_fee": 100,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Illinois": {
+      "llc_fee": 150,
+      "corp_fee": 150,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": true,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Indiana": {
+      "llc_fee": 95,
+      "corp_fee": 90,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Iowa": {
+      "llc_fee": 50,
+      "corp_fee": 50,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Kansas": {
+      "llc_fee": 160,
+      "corp_fee": 90,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Kentucky": {
+      "llc_fee": 40,
+      "corp_fee": 40,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Louisiana": {
+      "llc_fee": 100,
+      "corp_fee": 75,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Maine": {
+      "llc_fee": 175,
+      "corp_fee": 145,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Maryland": {
+      "llc_fee": 100,
+      "corp_fee": 120,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Massachusetts": {
+      "llc_fee": 500,
+      "corp_fee": 275,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Michigan": {
+      "llc_fee": 50,
+      "corp_fee": 60,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Minnesota": {
+      "llc_fee": 155,
+      "corp_fee": 135,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Mississippi": {
+      "llc_fee": 50,
+      "corp_fee": 50,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Missouri": {
+      "llc_fee": 50,
+      "corp_fee": 58,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Montana": {
+      "llc_fee": 35,
+      "corp_fee": 70,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Nebraska": {
+      "llc_fee": 110,
+      "corp_fee": 60,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": true
+    },
+    "Nevada": {
+      "llc_fee": 75,
+      "corp_fee": 75,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "New Hampshire": {
+      "llc_fee": 100,
+      "corp_fee": 100,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "New Jersey": {
+      "llc_fee": 125,
+      "corp_fee": 125,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": true,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "New Mexico": {
+      "llc_fee": 50,
+      "corp_fee": 100,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "New York": {
+      "llc_fee": 200,
+      "corp_fee": 125,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": true,
+        "fee": 50
+      },
+      "publishing": true
+    },
+    "North Carolina": {
+      "llc_fee": 125,
+      "corp_fee": 125,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "North Dakota": {
+      "llc_fee": 135,
+      "corp_fee": 100,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Ohio": {
+      "llc_fee": 99,
+      "corp_fee": 99,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": true,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Oklahoma": {
+      "llc_fee": 100,
+      "corp_fee": 100,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Oregon": {
+      "llc_fee": 100,
+      "corp_fee": 100,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Pennsylvania": {
+      "llc_fee": 125,
+      "corp_fee": 125,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": true,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Rhode Island": {
+      "llc_fee": 150,
+      "corp_fee": 230,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "South Carolina": {
+      "llc_fee": 110,
+      "corp_fee": 110,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "South Dakota": {
+      "llc_fee": 150,
+      "corp_fee": 150,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Tennessee": {
+      "llc_fee": 300,
+      "corp_fee": 100,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Texas": {
+      "llc_fee": 300,
+      "corp_fee": 300,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": true,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Utah": {
+      "llc_fee": 54,
+      "corp_fee": 70,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Vermont": {
+      "llc_fee": 125,
+      "corp_fee": 125,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Virginia": {
+      "llc_fee": 100,
+      "corp_fee": 25,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Washington": {
+      "llc_fee": 200,
+      "corp_fee": 200,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": true,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "West Virginia": {
+      "llc_fee": 100,
+      "corp_fee": 100,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Wisconsin": {
+      "llc_fee": 130,
+      "corp_fee": 100,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    },
+    "Wyoming": {
+      "llc_fee": 60,
+      "corp_fee": 100,
+      "dba_fee": 50,
+      "tax_id": {
+        "required": false,
+        "fee": 0
+      },
+      "publishing": false
+    }
+  }
+}

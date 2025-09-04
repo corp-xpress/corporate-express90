@@ -1,0 +1,208 @@
+{
+  "corpFee": 125,
+  "sCorpFee": 150,
+  "dbaCharge": 50,
+  "countyFeeEstimate": "25-50",
+  "states": {
+    "AL": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "AK": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "AZ": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "AR": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "CA": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "CO": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "CT": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "DE": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "FL": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "GA": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "HI": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "ID": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "IL": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "IN": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "IA": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "KS": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "KY": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "LA": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "ME": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "MD": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "MA": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "MI": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "MN": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "MS": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "MO": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "MT": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "NE": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "NV": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "NH": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "NJ": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "NM": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "NY": {
+      "stateFee": 0,
+      "publishingRequired": true
+    },
+    "NC": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "ND": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "OH": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "OK": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "OR": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "PA": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "RI": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "SC": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "SD": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "TN": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "TX": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "UT": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "VT": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "VA": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "WA": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "WV": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "WI": {
+      "stateFee": 0,
+      "publishingRequired": false
+    },
+    "WY": {
+      "stateFee": 0,
+      "publishingRequired": false
+    }
+  }
+}

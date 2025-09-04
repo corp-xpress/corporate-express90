@@ -1,0 +1,51 @@
+state,llc_fee,corp_fee,dba_fee,tax_id_required,tax_id_fee,publishing
+Alabama,200,200,50,False,0,False
+Alaska,250,250,50,False,0,False
+Arizona,50,60,50,False,0,True
+Arkansas,50,50,50,False,0,False
+California,70,100,50,True,0,False
+Colorado,50,50,50,False,0,False
+Connecticut,120,250,50,False,0,False
+Delaware,90,89,50,False,0,False
+Florida,125,70,50,True,0,False
+Georgia,100,100,50,True,0,False
+Hawaii,50,50,50,False,0,False
+Idaho,100,100,50,False,0,False
+Illinois,150,150,50,True,0,False
+Indiana,95,90,50,False,0,False
+Iowa,50,50,50,False,0,False
+Kansas,160,90,50,False,0,False
+Kentucky,40,40,50,False,0,False
+Louisiana,100,75,50,False,0,False
+Maine,175,145,50,False,0,False
+Maryland,100,120,50,False,0,False
+Massachusetts,500,275,50,False,0,False
+Michigan,50,60,50,False,0,False
+Minnesota,155,135,50,False,0,False
+Mississippi,50,50,50,False,0,False
+Missouri,50,58,50,False,0,False
+Montana,35,70,50,False,0,False
+Nebraska,110,60,50,False,0,True
+Nevada,75,75,50,False,0,False
+New Hampshire,100,100,50,False,0,False
+New Jersey,125,125,50,True,0,False
+New Mexico,50,100,50,False,0,False
+New York,200,125,50,True,50,True
+North Carolina,125,125,50,False,0,False
+North Dakota,135,100,50,False,0,False
+Ohio,99,99,50,True,0,False
+Oklahoma,100,100,50,False,0,False
+Oregon,100,100,50,False,0,False
+Pennsylvania,125,125,50,True,0,False
+Rhode Island,150,230,50,False,0,False
+South Carolina,110,110,50,False,0,False
+South Dakota,150,150,50,False,0,False
+Tennessee,300,100,50,False,0,False
+Texas,300,300,50,True,0,False
+Utah,54,70,50,False,0,False
+Vermont,125,125,50,False,0,False
+Virginia,100,25,50,False,0,False
+Washington,200,200,50,True,0,False
+West Virginia,100,100,50,False,0,False
+Wisconsin,130,100,50,False,0,False
+Wyoming,60,100,50,False,0,False

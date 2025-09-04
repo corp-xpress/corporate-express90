@@ -1,0 +1,252 @@
+{
+  "Alabama": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Alaska": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Arizona": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Arkansas": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "California": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Colorado": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Connecticut": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Delaware": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Florida": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Georgia": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Hawaii": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Idaho": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Illinois": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Indiana": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Iowa": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Kansas": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Kentucky": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Louisiana": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Maine": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Maryland": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Massachusetts": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Michigan": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Minnesota": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Mississippi": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Missouri": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Montana": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Nebraska": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Nevada": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "New Hampshire": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "New Jersey": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "New Mexico": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "New York": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "North Carolina": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "North Dakota": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Ohio": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Oklahoma": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Oregon": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Pennsylvania": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Rhode Island": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "South Carolina": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "South Dakota": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Tennessee": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Texas": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Utah": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Vermont": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Virginia": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Washington": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "West Virginia": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Wisconsin": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  },
+  "Wyoming": {
+    "stateFee": null,
+    "publishingRequired": false,
+    "stateTaxIdRequired": false
+  }
+}
